@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\Two-Sum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\Two-Sum.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\Two-Sum.AssemblyInfo.cs
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\Two-Sum.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\Two-Sum.sourcelink.json
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\bin\Debug\net9.0\Two-Sum.exe
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\bin\Debug\net9.0\Two-Sum.deps.json
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\bin\Debug\net9.0\Two-Sum.runtimeconfig.json
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\bin\Debug\net9.0\Two-Sum.dll
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\bin\Debug\net9.0\Two-Sum.pdb
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\Two-Sum.dll
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\refint\Two-Sum.dll
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\Two-Sum.pdb
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\Two-Sum.genruntimeconfig.cache
+C:\Users\user\Desktop\My-C#\LeetCode-Practice\Two-Sum\obj\Debug\net9.0\ref\Two-Sum.dll

@@ -2,7 +2,7 @@ namespace LeetCode_Practice;
 
 public class Solution
 {
-    public int[] TwoSum(int[] nums, int target)
+    public static int[] TwoSum(int[] nums, int target)
     {
         return nums;
     }
