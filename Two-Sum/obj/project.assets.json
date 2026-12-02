@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\Desktop\\My-C#\\LeetCode-Practice\\LeetCode-Practice\\LeetCode-Practice.csproj",
-      "projectName": "LeetCode-Practice",
-      "projectPath": "C:\\Users\\user\\Desktop\\My-C#\\LeetCode-Practice\\LeetCode-Practice\\LeetCode-Practice.csproj",
+      "projectUniqueName": "C:\\Users\\user\\Desktop\\My-C#\\LeetCode-Practice\\Two-Sum\\Two-Sum.csproj",
+      "projectName": "Two-Sum",
+      "projectPath": "C:\\Users\\user\\Desktop\\My-C#\\LeetCode-Practice\\Two-Sum\\Two-Sum.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\Desktop\\My-C#\\LeetCode-Practice\\LeetCode-Practice\\obj\\",
+      "outputPath": "C:\\Users\\user\\Desktop\\My-C#\\LeetCode-Practice\\Two-Sum\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
